@@ -1,0 +1,30 @@
+{
+  "founder_name": "Alex",
+  "company_name": "DevTools Inc",
+  "product_category": "open-source dev tool",
+  "month": 12,
+  "cash": 1250,
+  "users": 1500,
+  "revenue": 50,
+  "costs": 30,
+  "energy": 60,
+  "hype": 45,
+  "quality": 80,
+  "stability": 75,
+  "reputation": 65,
+  "community": 40,
+  "team_size": 1,
+  "company_level": "Garage",
+  "unlocked_upgrades": [
+    "GitHub Pages demo",
+    "CLI installer"
+  ],
+  "achievements": [
+    "first 10 users",
+    "first 100 users",
+    "first 1,000 users"
+  ],
+  "active_modifiers": [],
+  "failed_launches": 1,
+  "total_launches": 4
+}
